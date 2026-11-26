@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tênis limpo, jogo ganho: e-book grátis | Kinho Shoes</title>
+  <meta name="description" content="Aprenda a limpar, secar e guardar seu tênis para ele durar muito mais. Baixe o e-book grátis da Kinho Shoes.">
+  <meta name="theme-color" content="#161616">
+
+  <!-- Google Fonts: Montserrat ExtraBold (normal e itálico) e Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,800;1,800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos da página -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Link para teclado/leitor de tela pular direto ao formulário -->
+  <a class="pular" href="#formulario">Ir para o formulário</a>
+
+  <!-- 1. CABEÇALHO COM O LOGO -->
+  <header class="cabecalho">
+    <div class="container">
+      <img class="logo" src="logo.png" alt="Kinho Shoes" width="144" height="96">
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 2. HERO: texto à esquerda, formulário à direita (no celular, o formulário vai para baixo) -->
+    <section class="hero">
+      <div class="container hero-grade">
+
+        <!-- Coluna do texto -->
+        <div class="hero-texto">
+          <p class="selo">E-BOOK GRATUITO</p>
+
+          <h1>
+            <span>Tênis limpo,</span>
+            <span class="destaque">jogo ganho:</span>
+            <span>5 dicas!</span>
+          </h1>
+
+          <p class="subtitulo">Aprenda a limpar, secar e guardar seu tênis para ele durar muito mais.</p>
+
+          <ul class="beneficios">
+            <li>Como limpar sem estragar</li>
+            <li>Como secar do jeito certo</li>
+            <li>Como evitar mau cheiro</li>
+          </ul>
+        </div>
+
+        <!-- Coluna do formulário (card) -->
+        <div class="card" id="formulario">
+
+          <!-- Área que some depois do envio -->
+          <div id="form-area">
+            <h2 class="card-titulo">Baixe grátis agora</h2>
+            <p class="card-texto">Preencha e o e-book é liberado na hora.</p>
+
+            <form id="form-lead" novalidate>
+
+              <div class="campo">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" placeholder="Seu nome">
+              </div>
+
+              <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="voce@email.com">
+              </div>
+
+              <div class="campo">
+                <label for="whatsapp">WhatsApp</label>
+                <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel-national" inputmode="tel" placeholder="(00) 00000-0000" maxlength="15">
+              </div>
+
+              <p class="dica">Preencha pelo menos o e-mail ou o WhatsApp.</p>
+
+              <!-- HONEYPOT: campo-armadilha escondido via CSS (fora da tela).
+                   Pessoas não veem, robôs preenchem. -->
+              <div class="armadilha" aria-hidden="true">
+                <label for="contato-extra">Não preencha este campo</label>
+                <input type="text" id="contato-extra" name="contato_extra" tabindex="-1" autocomplete="off">
+              </div>
+
+              <!-- CAPTCHA de soma: os números são sorteados pelo script.js -->
+              <div class="campo campo-soma">
+                <label for="soma">Anti-robô: quanto é <span id="soma-texto">0 + 0</span>?</label>
+                <input type="text" id="soma" name="soma" inputmode="numeric" autocomplete="off" maxlength="2">
+              </div>
+
+              <!-- Aceite obrigatório -->
+              <div class="aceite">
+                <input type="checkbox" id="aceite" name="aceite">
+                <label for="aceite">
+                  Aceito receber conteúdos da Kinho Shoes e concordo com a
+                  <a href="politica-de-privacidade.html" target="_blank" rel="noopener">política de privacidade</a>.
+                </label>
+              </div>
+
+              <!-- Mensagens de erro (ficam acima do botão) -->
+              <div id="erros" class="erros" role="alert" aria-live="assertive"></div>
+
+              <button type="submit" id="botao-enviar" class="botao">Quero meu e-book grátis</button>
+            </form>
+          </div>
+
+          <!-- Mensagem de sucesso (começa escondida) -->
+          <div id="sucesso" class="sucesso" tabindex="-1" hidden>
+            <span class="sucesso-selo" aria-hidden="true">✓</span>
+            <h2 class="card-titulo">Boa! Seu e-book está liberado</h2>
+            <p>Baixe agora e deixe seu par pronto para a próxima partida.</p>
+            <a class="botao" href="ebook.pdf" download>Baixar e-book (PDF)</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O QUE VOCÊ VAI ENCONTRAR: 3 cards numerados -->
+    <section class="secao" id="conteudo">
+      <div class="container">
+        <h2 class="secao-titulo">O que você vai encontrar</h2>
+        <p class="secao-intro">São 5 dicas rápidas e um checklist no final. Estes 3 temas já valem o download:</p>
+
+        <ol class="passos" role="list">
+          <li class="passo">
+            <span class="passo-numero" aria-hidden="true">1</span>
+            <h3>Como limpar sem estragar</h3>
+            <p>Escova macia, água morna e sabão neutro. E por que máquina de lavar é furada.</p>
+          </li>
+          <li class="passo">
+            <span class="passo-numero" aria-hidden="true">2</span>
+            <h3>Como secar do jeito certo</h3>
+            <p>Papel por dentro, sombra e paciência. Sol forte e secador são os maiores inimigos do seu par.</p>
+          </li>
+          <li class="passo">
+            <span class="passo-numero" aria-hidden="true">3</span>
+            <h3>Como evitar mau cheiro</h3>
+            <p>Cadarço aberto, palmilha fora e nada de tênis suado fechado na mochila.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. SOBRE A MARCA -->
+    <section class="secao sobre">
+      <div class="container">
+        <h2 class="secao-titulo">Sobre a Kinho Shoes</h2>
+        <p>A Kinho Shoes nasceu para quem vive o basquete. Vendemos tênis para a quadra, meias, talco, slippers e outros acessórios, sempre com foco no seu conforto e na qualidade de cada produto. Entregamos em todo o Brasil, direto no seu endereço.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 5. RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p>
+        © <span id="ano">2026</span> Kinho Shoes. Todos os direitos reservados.
+        <a href="politica-de-privacidade.html">Política de privacidade</a>
+      </p>
+
+      <ul class="rodape-links" role="list">
+        <li><a href="https://wa.me/5515998501675" target="_blank" rel="noopener">WhatsApp: (15) 99850-1675</a></li>
+        <!-- TROQUE pelo link real do Instagram e do site -->
+        <li><a href="https://instagram.com/SEU_PERFIL" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.SEU-SITE.com.br" target="_blank" rel="noopener">Site</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Script da página (sempre por último) -->
+  <script src="script.js"></script>
+</body>
+</html>
